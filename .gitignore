@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pt.tmp
+*.png
+runs/
+outputs/
+data/
+*.csv
+config.*.json
+environment.*.json
+!figures/*.png
+!results/*.png
+!results/*.csv

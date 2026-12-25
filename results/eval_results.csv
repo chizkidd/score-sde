@@ -1,0 +1,2 @@
+sampler,steps,samples,fid,is,nfe,seconds
+em,1000,10000,7.393391572441601,8.375164052662072,,23695
